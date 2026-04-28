@@ -5,12 +5,14 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
 
+import Home from './views/Home';
+
 function App() {
   return (
     <BrowserRouter>
       <Navbar />
       <Routes>
-        <Route path="/" element={<><Hero /><About /></>} />
+        <Route path="/" element={<Home />} />
         <Route path="/services" element={<Services />} />
       </Routes>
       <Footer />
